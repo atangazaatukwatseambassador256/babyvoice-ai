@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" role="img" aria-labelledby="title desc">
+<title id="title">BabyVoice AI — parent, baby and friendly voice assistant</title>
+<desc id="desc">A warm illustration of a mother cuddling her smiling baby beside a friendly voice assistant robot, with sound waves and baby-care symbols.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4eaff"/><stop offset="1" stop-color="#ffeaf1"/></linearGradient>
+ <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e78bbd"/><stop offset="1" stop-color="#9c80e9"/></linearGradient>
+ <linearGradient id="bot" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b9d9ff"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#5b4a87" flood-opacity=".16"/></filter>
+</defs>
+<rect width="960" height="680" rx="42" fill="url(#bg)"/>
+<circle cx="480" cy="330" r="250" fill="#fff" opacity=".36"/>
+<path d="M0 520Q160 450 300 530T600 525T960 500V680H0Z" fill="#e6ddff" opacity=".8"/>
+<g opacity=".85"><circle cx="720" cy="105" r="46" fill="#fff" stroke="#d9caff" stroke-width="5"/><path d="M697 111h46M720 88v46" stroke="#a18be9" stroke-width="8" stroke-linecap="round"/><circle cx="850" cy="240" r="43" fill="#fff" stroke="#ffd5e5" stroke-width="5"/><path d="M850 218c-25-20-42 17 0 42 42-25 25-62 0-42Z" fill="#f28db9"/><circle cx="660" cy="225" r="42" fill="#fff" stroke="#d9caff" stroke-width="5"/><path d="M640 235h40v-25h-40zM650 210v-10h20v10" fill="#8db5ef"/></g>
+<!-- mother -->
+<g filter="url(#shadow)">
+ <path d="M65 680c10-150 80-244 202-244 122 0 185 92 205 244Z" fill="url(#shirt)"/>
+ <path d="M140 255c-8-115 64-190 154-184 91 6 145 91 126 185-10 52-50 111-115 128-82 22-157-52-165-129Z" fill="#4b2c29"/>
+ <path d="M163 260c-5-87 42-148 116-151 77-3 126 56 121 139-5 83-57 139-124 139-67 0-109-52-113-127Z" fill="#8b513c"/>
+ <path d="M155 250c-28-88 13-190 110-208 106-19 171 57 166 161-31-45-71-57-111-55-56 3-90 44-112 99-17 40-33 45-53 3Z" fill="#241b25"/>
+ <path d="M173 166c-9-53 33-109 90-120M240 80c-30 15-49 46-56 80M302 65c-29 7-56 29-70 56M365 99c-27-24-60-34-92-29" fill="none" stroke="#39252b" stroke-width="15" stroke-linecap="round"/>
+ <path d="M213 249q22-16 43 0M319 249q20-14 40 1" fill="none" stroke="#3b2526" stroke-width="8" stroke-linecap="round"/>
+ <path d="M270 299q32 28 64-1" fill="none" stroke="#5b292b" stroke-width="8" stroke-linecap="round"/>
+ <circle cx="208" cy="283" r="9" fill="#f6b4a6"/><circle cx="367" cy="282" r="9" fill="#f6b4a6"/>
+ <path d="M251 354q-30 42-70 66l-45 86 103 77 140-84-20-103q-52-5-108-42Z" fill="#e6a1c8"/>
+</g>
+<!-- baby -->
+<g filter="url(#shadow)">
+ <path d="M228 680c10-98 58-162 142-162 84 0 143 61 156 162Z" fill="#8fc4f2"/>
+ <path d="M278 449c-10-76 31-131 96-135 70-4 119 52 110 125-8 67-51 108-107 108-57 0-91-37-99-98Z" fill="#a96548"/>
+ <path d="M278 438c-5-69 30-124 91-132 50-7 91 22 107 64-41-17-72-15-100 8-30 24-45 52-55 79-20-1-34-8-43-19Z" fill="#302329"/>
+ <path d="M315 454q16-12 31 1M394 452q16-12 31 1" fill="none" stroke="#352329" stroke-width="7" stroke-linecap="round"/>
+ <path d="M345 490q30 32 60-2" fill="none" stroke="#713a38" stroke-width="8" stroke-linecap="round"/>
+ <circle cx="310" cy="477" r="8" fill="#e99586"/><circle cx="429" cy="475" r="8" fill="#e99586"/>
+ <path d="M296 534q83 42 166 0l49 146H235Z" fill="#f9f5ff"/>
+ <path d="M332 567q36 28 77 0" fill="none" stroke="#e2c5ef" stroke-width="8" stroke-linecap="round"/>
+</g>
+<!-- sound waves -->
+<g fill="none" stroke="#8c7aef" stroke-width="10" stroke-linecap="round" opacity=".95">
+ <path d="M493 330v42M522 300v102M551 320v62M580 278v145M609 312v75M638 292v105"/>
+</g>
+<path d="M478 350h-26M654 350h25" stroke="#8c7aef" stroke-width="8" stroke-linecap="round"/>
+<!-- friendly robot -->
+<g filter="url(#shadow)">
+ <rect x="700" y="326" width="200" height="177" rx="66" fill="url(#bot)" stroke="#8db7ef" stroke-width="8"/>
+ <rect x="727" y="352" width="146" height="100" rx="42" fill="#1b2c5c"/>
+ <path d="M761 400q16-22 32 0M815 400q16-22 32 0" fill="none" stroke="#6de2ff" stroke-width="9" stroke-linecap="round"/>
+ <path d="M786 424q18 15 36 0" fill="none" stroke="#6de2ff" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="800" cy="485" r="13" fill="#65d9ff"/>
+ <path d="M800 326v-28M788 298h24" stroke="#7ba9ee" stroke-width="9" stroke-linecap="round"/>
+ <rect x="665" y="375" width="38" height="83" rx="19" fill="#c6e0ff" stroke="#8db7ef" stroke-width="7"/>
+ <rect x="897" y="375" width="38" height="83" rx="19" fill="#c6e0ff" stroke="#8db7ef" stroke-width="7"/>
+ <path d="M735 508q-26 50-8 91M866 508q26 50 8 91" fill="none" stroke="#8db7ef" stroke-width="22" stroke-linecap="round"/>
+</g>
+<g font-family="system-ui,sans-serif" font-weight="800" text-anchor="middle"><rect x="340" y="36" width="280" height="54" rx="27" fill="#fff" opacity=".9"/><text x="480" y="72" font-size="25" fill="#6654c8">A little help for big feelings</text></g>
+</svg>
